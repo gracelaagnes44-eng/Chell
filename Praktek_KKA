@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Halaman Sederhana</title>
+</head>
+<body>
+    <h1>Halo, dunia!</h1>
+    <p>Ini adalah halaman HTML sederhana.</p>
+
+    <button onclick="alert('Tombol diklik!')">Klik Saya</button>
+</body>
+</html>
